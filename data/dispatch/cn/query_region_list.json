@@ -1,0 +1,13 @@
+{
+  "custom_config": {
+    "sdkenv": "0"
+  },
+  "regions": [
+    {
+      "dispatch_url": "https://prod-gf-cn-dp01-outer.hygxbgd.com/query_cur_region",
+      "name": "prod_gf_cn",
+      "title": "露卡之心",
+      "type": "prod"
+    }
+  ]
+}

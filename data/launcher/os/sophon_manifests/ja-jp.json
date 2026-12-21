@@ -1,0 +1,111 @@
+{
+  "category_id": "10494",
+  "file_count": 20,
+  "files": [
+    {
+      "md5": "a7153cd554fa899266eed3943dc8c87f",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_1.pck",
+      "size": 73468080
+    },
+    {
+      "md5": "d05150257676d285c05ab91bf430256f",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_10.pck",
+      "size": 74636022
+    },
+    {
+      "md5": "1561bc0b1505e3f8956b702ee8255f3d",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_11.pck",
+      "size": 74751533
+    },
+    {
+      "md5": "4941ecda88ddb7c96dc51f004e3cbb20",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_12.pck",
+      "size": 75200202
+    },
+    {
+      "md5": "988f64562db8c6f3721dceb557c2b55f",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_13.pck",
+      "size": 74562406
+    },
+    {
+      "md5": "5eb5ddeefc944a42ec22512da4b1101b",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_14.pck",
+      "size": 74992225
+    },
+    {
+      "md5": "b858badea07f868ad073c8ebf91d93fa",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_15.pck",
+      "size": 75453801
+    },
+    {
+      "md5": "2db7102389a5474518897be4ee1684e0",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_16.pck",
+      "size": 74963851
+    },
+    {
+      "md5": "79fdd394918b68a86113dc59e6966a1e",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_17.pck",
+      "size": 75486690
+    },
+    {
+      "md5": "38f3be9b09abfe2a6b8ae0d2e464f10f",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_18.pck",
+      "size": 837390
+    },
+    {
+      "md5": "0260de8c5e1fce40fb0ecc13c45364b3",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_2.pck",
+      "size": 75377425
+    },
+    {
+      "md5": "92a3739b23d879e36955a2b8a0daa5b5",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_3.pck",
+      "size": 75230676
+    },
+    {
+      "md5": "4315d76bee1e92fafb35ac093d435776",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_4.pck",
+      "size": 74966836
+    },
+    {
+      "md5": "3e1246ea9d7e179ebd4c1ced88da83b3",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_5.pck",
+      "size": 74679825
+    },
+    {
+      "md5": "c6513067deba98277dc10da35cb8dfb9",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_6.pck",
+      "size": 74651181
+    },
+    {
+      "md5": "27de9eba4ea11fc9fe75394091d8082f",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_7.pck",
+      "size": 75456297
+    },
+    {
+      "md5": "78339f590e1a57e44f983b35fcd990ee",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_8.pck",
+      "size": 71332211
+    },
+    {
+      "md5": "69317f770481ed15acecf5391bffc808",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/External_Japanese_9.pck",
+      "size": 74280975
+    },
+    {
+      "md5": "c90c070360f2a43985964f4fba6ecc90",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/SoundBank_Japanese_1.pck",
+      "size": 1251951
+    },
+    {
+      "md5": "c4c007286fceaf122a8adcdfe383e8f4",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/Japanese/Stream_Japanese_1.pck",
+      "size": 4753677
+    }
+  ],
+  "manifest_id": "manifest_3a61594d46f20d7f_ab12e15e6ae11c8276d23e393137df68",
+  "matching_field": "ja-jp",
+  "package_id": "vW3pGuqDaE",
+  "tag": "1.0.0",
+  "total_size": 1276333254
+}

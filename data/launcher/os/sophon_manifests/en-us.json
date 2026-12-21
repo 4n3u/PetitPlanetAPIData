@@ -1,0 +1,86 @@
+{
+  "category_id": "10493",
+  "file_count": 15,
+  "files": [
+    {
+      "md5": "bae1f75c731b7a69cbbf04737637efa5",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_1.pck",
+      "size": 74644590
+    },
+    {
+      "md5": "461139a33795cd8a6f5a226bce79daed",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_10.pck",
+      "size": 75118839
+    },
+    {
+      "md5": "28b3644a0bc42c4b0dafe8f9d0435281",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_11.pck",
+      "size": 74746918
+    },
+    {
+      "md5": "b13c8245d13ee4b010da5328ddc382cb",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_12.pck",
+      "size": 75161635
+    },
+    {
+      "md5": "3f648d3bdb44101f11e04d09977c518b",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_13.pck",
+      "size": 53181812
+    },
+    {
+      "md5": "aadb8ee7a8ac3d11d248a1458b145697",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_2.pck",
+      "size": 75204566
+    },
+    {
+      "md5": "e58052b0f2538cdf6aa711adb7b5a2eb",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_3.pck",
+      "size": 74751692
+    },
+    {
+      "md5": "91601444444daa94877ea8a25fbff543",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_4.pck",
+      "size": 73020967
+    },
+    {
+      "md5": "8610238511e5be80b593389d15791868",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_5.pck",
+      "size": 75262781
+    },
+    {
+      "md5": "c5ea48f79c5a8cf029a6cd09260c341b",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_6.pck",
+      "size": 73325655
+    },
+    {
+      "md5": "c657160aac95df6f97ae3ef0e9eba36b",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_7.pck",
+      "size": 75243554
+    },
+    {
+      "md5": "c71cc6707d832699baa749c4948f24e4",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_8.pck",
+      "size": 74803427
+    },
+    {
+      "md5": "46fc00378b8e8d7a87c74e9be4e14e80",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/External_US_9.pck",
+      "size": 74286932
+    },
+    {
+      "md5": "460037823def58fdda9a822d89e020ff",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/SoundBank_US_1.pck",
+      "size": 1104032
+    },
+    {
+      "md5": "9056eba28b1e4ef9df062cc4244c3255",
+      "name": "PetitPlanet_Data/Persistent/AudioAssets/Windows/English(US)/Stream_US_1.pck",
+      "size": 4825827
+    }
+  ],
+  "manifest_id": "manifest_fc2e1ea0d5394933_6971f0c288bd792f69144780c0d9fbd3",
+  "matching_field": "en-us",
+  "package_id": "vW3pGuqDaE",
+  "tag": "1.0.0",
+  "total_size": 954683227
+}

@@ -1,0 +1,195 @@
+{
+  "data": {
+    "build_id": "hnYXZSYgvVN7",
+    "manifests": [
+      {
+        "category_id": "10260",
+        "category_name": "【境外】外网正式-游戏资源",
+        "chunk_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "deduplicated_stats": {
+          "chunk_count": "13110",
+          "compressed_size": "12896376079",
+          "file_count": "2244",
+          "uncompressed_size": "14118051997"
+        },
+        "manifest": {
+          "checksum": "085432196ec8920039856fd51d9961fe",
+          "compressed_size": "1089106",
+          "id": "manifest_a4eaf7d81d516d0e_085432196ec8920039856fd51d9961fe",
+          "uncompressed_size": "2145565"
+        },
+        "manifest_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "matching_field": "game",
+        "stats": {
+          "chunk_count": "13167",
+          "compressed_size": "12934416120",
+          "file_count": "2244",
+          "uncompressed_size": "14177864737"
+        }
+      },
+      {
+        "category_id": "10492",
+        "category_name": "【境外】外网正式-语音包-中文",
+        "chunk_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "deduplicated_stats": {
+          "chunk_count": "739",
+          "compressed_size": "852215561",
+          "file_count": "14",
+          "uncompressed_size": "853744361"
+        },
+        "manifest": {
+          "checksum": "726c3bd3c442530dcd8bed8797d90d25",
+          "compressed_size": "58921",
+          "id": "manifest_368cdead86526c42_726c3bd3c442530dcd8bed8797d90d25",
+          "uncompressed_size": "109134"
+        },
+        "manifest_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "matching_field": "zh-cn",
+        "stats": {
+          "chunk_count": "739",
+          "compressed_size": "852215561",
+          "file_count": "14",
+          "uncompressed_size": "853744361"
+        }
+      },
+      {
+        "category_id": "10493",
+        "category_name": "【境外】外网正式-语音包-英文",
+        "chunk_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "deduplicated_stats": {
+          "chunk_count": "817",
+          "compressed_size": "950328390",
+          "file_count": "15",
+          "uncompressed_size": "954683227"
+        },
+        "manifest": {
+          "checksum": "6971f0c288bd792f69144780c0d9fbd3",
+          "compressed_size": "65061",
+          "id": "manifest_fc2e1ea0d5394933_6971f0c288bd792f69144780c0d9fbd3",
+          "uncompressed_size": "120593"
+        },
+        "manifest_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "matching_field": "en-us",
+        "stats": {
+          "chunk_count": "817",
+          "compressed_size": "950328390",
+          "file_count": "15",
+          "uncompressed_size": "954683227"
+        }
+      },
+      {
+        "category_id": "10494",
+        "category_name": "【境外】外网正式-语音包-日文",
+        "chunk_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "deduplicated_stats": {
+          "chunk_count": "1072",
+          "compressed_size": "1266556786",
+          "file_count": "20",
+          "uncompressed_size": "1276333254"
+        },
+        "manifest": {
+          "checksum": "ab12e15e6ae11c8276d23e393137df68",
+          "compressed_size": "85406",
+          "id": "manifest_3a61594d46f20d7f_ab12e15e6ae11c8276d23e393137df68",
+          "uncompressed_size": "158376"
+        },
+        "manifest_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "matching_field": "ja-jp",
+        "stats": {
+          "chunk_count": "1072",
+          "compressed_size": "1266556786",
+          "file_count": "20",
+          "uncompressed_size": "1276333254"
+        }
+      },
+      {
+        "category_id": "10495",
+        "category_name": "【境外】外网正式-语音包-韩文",
+        "chunk_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "deduplicated_stats": {
+          "chunk_count": "942",
+          "compressed_size": "1102818147",
+          "file_count": "17",
+          "uncompressed_size": "1106309118"
+        },
+        "manifest": {
+          "checksum": "05e5d27f5066f3bb6dccfa6071d8139d",
+          "compressed_size": "75022",
+          "id": "manifest_87a7b7908633d0e8_05e5d27f5066f3bb6dccfa6071d8139d",
+          "uncompressed_size": "138960"
+        },
+        "manifest_download": {
+          "compression": 1,
+          "encryption": 0,
+          "password": "",
+          "url_prefix": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+          "url_suffix": ""
+        },
+        "matching_field": "ko-kr",
+        "stats": {
+          "chunk_count": "942",
+          "compressed_size": "1102818147",
+          "file_count": "17",
+          "uncompressed_size": "1106309118"
+        }
+      }
+    ],
+    "tag": "1.0.0"
+  },
+  "message": "OK",
+  "retcode": 0
+}

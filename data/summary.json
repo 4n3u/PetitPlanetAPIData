@@ -1,0 +1,212 @@
+{
+  "cn": {
+    "client_meta": {
+      "build_num": "6985709",
+      "client_version": "CNRELWin1.0.0",
+      "dispatch_seed": "e7eacb6974af208d",
+      "package_id": "tandcWuNpH",
+      "tag": "1.0.0"
+    },
+    "dispatch": {
+      "android": {
+        "build_num": "6985709",
+        "client_version": "CNRELWin1.0.0",
+        "data": "live_1.0_1858312_8add42c489",
+        "data_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "res": "live_1.0_1839616_a7718a1e2f",
+        "res_md5": "5764f6a84f58eeb6ad54e2d8a32207f2",
+        "silence": "live_1.0_1829668_02eeb3c972"
+      },
+      "ios": {
+        "build_num": "6985709",
+        "client_version": "CNRELWin1.0.0",
+        "data": "live_1.0_1858312_8add42c489",
+        "data_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "res": "live_1.0_1839616_a7718a1e2f",
+        "res_md5": "871677ac0419963b9ef6bcddc4242dbb",
+        "silence": "live_1.0_1829668_02eeb3c972"
+      },
+      "pc": {
+        "build_num": "6985709",
+        "client_version": "CNRELWin1.0.0",
+        "data": "live_1.0_1858312_8add42c489",
+        "data_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "res": "live_1.0_1839616_a7718a1e2f",
+        "res_md5": "8dfb538187560d1310d225fea0331126",
+        "silence": "live_1.0_1829668_02eeb3c972"
+      }
+    },
+    "label": "CN",
+    "launcher": {
+      "main_package_id": "tandcWuNpH",
+      "main_tag": "1.0.0",
+      "pre_download_tag": null
+    },
+    "revisions": {
+      "data": {
+        "branch": "live_1.0",
+        "revision": 1858312,
+        "suffix": "8add42c489",
+        "version_file_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "version_file_size": 2855
+      },
+      "res": {
+        "Android": {
+          "branch": "live_1.0",
+          "catalog_file_md5": "88fed2b77b8583b4152d27c4b472f55f",
+          "catalog_file_size": 114474,
+          "revision": 1839616,
+          "suffix": "a7718a1e2f",
+          "version_file_md5": "5764f6a84f58eeb6ad54e2d8a32207f2",
+          "version_file_size": 73814
+        },
+        "StandaloneWindows64": {
+          "branch": "live_1.0",
+          "catalog_file_md5": "1c0e08b600cd363f362733b8595f0cdb",
+          "catalog_file_size": 301930,
+          "revision": 1839616,
+          "suffix": "a7718a1e2f",
+          "version_file_md5": "8dfb538187560d1310d225fea0331126",
+          "version_file_size": 176548
+        },
+        "iOS": {
+          "branch": "live_1.0",
+          "catalog_file_md5": "755b0e190a12cf9c352e60c1b23f1987",
+          "catalog_file_size": 114468,
+          "revision": 1839616,
+          "suffix": "a7718a1e2f",
+          "version_file_md5": "871677ac0419963b9ef6bcddc4242dbb",
+          "version_file_size": 72537
+        }
+      },
+      "silence_data": {
+        "Android": {
+          "branch": "live_1.0",
+          "revision": 1829668,
+          "suffix": "02eeb3c972",
+          "version_file_md5": "e289c2f37568ba0884a7eb4b39f2af0e",
+          "version_file_size": 97
+        },
+        "StandaloneWindows64": {
+          "branch": "live_1.0",
+          "revision": 1829668,
+          "suffix": "02eeb3c972",
+          "version_file_md5": "1d2df5c7dec44576e067990b81e76a38",
+          "version_file_size": 97
+        },
+        "iOS": {
+          "branch": "live_1.0",
+          "revision": 1829668,
+          "suffix": "02eeb3c972",
+          "version_file_md5": "9f154d2d1791aeca9bb32a1f689dc5f3",
+          "version_file_size": 95
+        }
+      }
+    }
+  },
+  "os": {
+    "client_meta": {
+      "build_num": "6985807",
+      "client_version": "OSRELWin1.0.0",
+      "dispatch_seed": "d6b6ae6b1b922392",
+      "package_id": "vW3pGuqDaE",
+      "tag": "1.0.0"
+    },
+    "dispatch": {
+      "android": {
+        "build_num": "6985807",
+        "client_version": "OSRELWin1.0.0",
+        "data": "live_1.0_1858312_8add42c489",
+        "data_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "res": "live_1.0_1839616_a7718a1e2f",
+        "res_md5": "5764f6a84f58eeb6ad54e2d8a32207f2",
+        "silence": "live_1.0_1829668_02eeb3c972"
+      },
+      "ios": {
+        "build_num": "6985807",
+        "client_version": "OSRELWin1.0.0",
+        "data": "live_1.0_1858312_8add42c489",
+        "data_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "res": "live_1.0_1839616_a7718a1e2f",
+        "res_md5": "871677ac0419963b9ef6bcddc4242dbb",
+        "silence": "live_1.0_1829668_02eeb3c972"
+      },
+      "pc": {
+        "build_num": "6985807",
+        "client_version": "OSRELWin1.0.0",
+        "data": "live_1.0_1858312_8add42c489",
+        "data_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "res": "live_1.0_1839616_a7718a1e2f",
+        "res_md5": "8dfb538187560d1310d225fea0331126",
+        "silence": "live_1.0_1829668_02eeb3c972"
+      }
+    },
+    "label": "OS",
+    "launcher": {
+      "main_package_id": "vW3pGuqDaE",
+      "main_tag": "1.0.0",
+      "pre_download_tag": null
+    },
+    "revisions": {
+      "data": {
+        "branch": "live_1.0",
+        "revision": 1858312,
+        "suffix": "8add42c489",
+        "version_file_md5": "3db5913de04932a93e6a7cd0036513ab",
+        "version_file_size": 2855
+      },
+      "res": {
+        "Android": {
+          "branch": "live_1.0",
+          "catalog_file_md5": "88fed2b77b8583b4152d27c4b472f55f",
+          "catalog_file_size": 114474,
+          "revision": 1839616,
+          "suffix": "a7718a1e2f",
+          "version_file_md5": "5764f6a84f58eeb6ad54e2d8a32207f2",
+          "version_file_size": 73814
+        },
+        "StandaloneWindows64": {
+          "branch": "live_1.0",
+          "catalog_file_md5": "1c0e08b600cd363f362733b8595f0cdb",
+          "catalog_file_size": 301930,
+          "revision": 1839616,
+          "suffix": "a7718a1e2f",
+          "version_file_md5": "8dfb538187560d1310d225fea0331126",
+          "version_file_size": 176548
+        },
+        "iOS": {
+          "branch": "live_1.0",
+          "catalog_file_md5": "755b0e190a12cf9c352e60c1b23f1987",
+          "catalog_file_size": 114468,
+          "revision": 1839616,
+          "suffix": "a7718a1e2f",
+          "version_file_md5": "871677ac0419963b9ef6bcddc4242dbb",
+          "version_file_size": 72537
+        }
+      },
+      "silence_data": {
+        "Android": {
+          "branch": "live_1.0",
+          "revision": 1829668,
+          "suffix": "02eeb3c972",
+          "version_file_md5": "e289c2f37568ba0884a7eb4b39f2af0e",
+          "version_file_size": 97
+        },
+        "StandaloneWindows64": {
+          "branch": "live_1.0",
+          "revision": 1829668,
+          "suffix": "02eeb3c972",
+          "version_file_md5": "1d2df5c7dec44576e067990b81e76a38",
+          "version_file_size": 97
+        },
+        "iOS": {
+          "branch": "live_1.0",
+          "revision": 1829668,
+          "suffix": "02eeb3c972",
+          "version_file_md5": "9f154d2d1791aeca9bb32a1f689dc5f3",
+          "version_file_size": 95
+        }
+      }
+    }
+  }
+}

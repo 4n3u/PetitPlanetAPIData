@@ -1,0 +1,40 @@
+{
+  "msg": "",
+  "region_info": {
+    "cdkey_url": "https://hyg-sdk-os.hoyoverse.com/common/apicdkey/api/exchangeCdkey?auth_appid=apicdkey&sign_type=2&authkey_ver=1",
+    "client_config": {
+      "photoShareChannelSwitch": [
+        23
+      ]
+    },
+    "client_secret_key": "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",
+    "data_url": "https://autopatchos.hygxbgd.com/",
+    "data_version_config": {
+      "branch": "live_1.0",
+      "md5": "3db5913de04932a93e6a7cd0036513ab",
+      "silence_suffix": "02eeb3c972",
+      "silence_version": 1829668,
+      "size": 2855,
+      "suffix": "8add42c489",
+      "version": 1858312
+    },
+    "feedback_url": "https://cs.hoyoverse.com/csc-service-center-fe/index.html?sign_type=2&auth_appid=csc&authkey_ver=1&win_direction=portrait&login_type=account&page_id=39&goToHall=true",
+    "gateserver_port": 5341,
+    "privacy_policy_url": "https://account.hoyoverse.com/single-page/agreement-in-game.html#/privacy?app_id=18&biz=hyg_global",
+    "res_version_config": {
+      "branch": "live_1.0",
+      "md5": "5764f6a84f58eeb6ad54e2d8a32207f2",
+      "size": 73814,
+      "suffix": "a7718a1e2f",
+      "version": 1839616
+    },
+    "resource_url": "https://autopatchos.hygxbgd.com/"
+  },
+  "request": {
+    "build_num": "6985807",
+    "platform": 2,
+    "platform_dir": "Android",
+    "version": "OSRELWin1.0.0"
+  },
+  "retcode": 0
+}

@@ -1,0 +1,35 @@
+{
+  "msg": "",
+  "region_info": {
+    "cdkey_url": "https://hyg-sdk-s.mihoyo.com/common/apicdkey/api/exchangeCdkey?auth_appid=apicdkey&sign_type=2&authkey_ver=1",
+    "client_secret_key": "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",
+    "data_url": "https://autopatchcn.hygxbgd.com/",
+    "data_version_config": {
+      "branch": "live_1.0",
+      "md5": "3db5913de04932a93e6a7cd0036513ab",
+      "silence_suffix": "02eeb3c972",
+      "silence_version": 1829668,
+      "size": 2855,
+      "suffix": "8add42c489",
+      "version": 1858312
+    },
+    "feedback_url": "{\"1\":\"https://webstatic.mihoyo.com/csc-service-center-fe/index.html?sign_type=2&auth_appid=csc&authkey_ver=1&win_direction=portrait&login_type=account&page_id=46&goToHall=true\",\"14\":\"https://webstatic.mihoyo.com/csc-custom-channel-fe/index.html?page_id=46&channel_user=EXTERNAL_PLAYER&need_login=true&visitor_mod=false&login_type=account&lang=zh-cn&special_region=true&sign_type=2&auth_appid=csc&authkey_ver=1&win_direction=portrait#/questionList\"}",
+    "gateserver_port": 5341,
+    "privacy_policy_url": "https://user.mihoyo.com/sdk/agreement.html#/priv_proto?app_id=13&biz=hyg_cn",
+    "res_version_config": {
+      "branch": "live_1.0",
+      "md5": "871677ac0419963b9ef6bcddc4242dbb",
+      "size": 72537,
+      "suffix": "a7718a1e2f",
+      "version": 1839616
+    },
+    "resource_url": "https://autopatchcn.hygxbgd.com/"
+  },
+  "request": {
+    "build_num": "6985709",
+    "platform": 1,
+    "platform_dir": "iOS",
+    "version": "CNRELWin1.0.0"
+  },
+  "retcode": 0
+}

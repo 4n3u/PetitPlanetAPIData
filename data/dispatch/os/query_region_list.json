@@ -1,0 +1,31 @@
+{
+  "custom_config": {
+    "sdkenv": "2"
+  },
+  "regions": [
+    {
+      "dispatch_url": "https://prod-official-us-dp01-outer.hygxbgd.com/query_cur_region",
+      "name": "prod_official_us",
+      "title": "America",
+      "type": "prod"
+    },
+    {
+      "dispatch_url": "https://prod-official-eu-dp01-outer.hygxbgd.com/query_cur_region",
+      "name": "prod_official_eu",
+      "title": "Europe",
+      "type": "prod"
+    },
+    {
+      "dispatch_url": "https://prod-official-asia-dp01-outer.hygxbgd.com/query_cur_region",
+      "name": "prod_official_asia",
+      "title": "Asia",
+      "type": "prod"
+    },
+    {
+      "dispatch_url": "https://prod-official-cht-dp01-outer.hygxbgd.com/query_cur_region",
+      "name": "prod_official_cht",
+      "title": "TW,HK,MO",
+      "type": "prod"
+    }
+  ]
+}

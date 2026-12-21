@@ -1,0 +1,34 @@
+{
+  "cn": {
+    "client_meta": {
+      "build_num": "6985709",
+      "client_version": "CNRELWin1.0.0",
+      "dispatch_seed": "e7eacb6974af208d",
+      "package_id": "tandcWuNpH",
+      "tag": "1.0.0"
+    },
+    "manifest_ids": {
+      "en-us": "manifest_fc2e1ea0d5394933_6971f0c288bd792f69144780c0d9fbd3",
+      "game": "manifest_9ce7b532db1595be_fbfee859631ee96e79e2a9cb00668561",
+      "ja-jp": "manifest_3a61594d46f20d7f_ab12e15e6ae11c8276d23e393137df68",
+      "ko-kr": "manifest_87a7b7908633d0e8_05e5d27f5066f3bb6dccfa6071d8139d",
+      "zh-cn": "manifest_368cdead86526c42_726c3bd3c442530dcd8bed8797d90d25"
+    }
+  },
+  "os": {
+    "client_meta": {
+      "build_num": "6985807",
+      "client_version": "OSRELWin1.0.0",
+      "dispatch_seed": "d6b6ae6b1b922392",
+      "package_id": "vW3pGuqDaE",
+      "tag": "1.0.0"
+    },
+    "manifest_ids": {
+      "en-us": "manifest_fc2e1ea0d5394933_6971f0c288bd792f69144780c0d9fbd3",
+      "game": "manifest_a4eaf7d81d516d0e_085432196ec8920039856fd51d9961fe",
+      "ja-jp": "manifest_3a61594d46f20d7f_ab12e15e6ae11c8276d23e393137df68",
+      "ko-kr": "manifest_87a7b7908633d0e8_05e5d27f5066f3bb6dccfa6071d8139d",
+      "zh-cn": "manifest_368cdead86526c42_726c3bd3c442530dcd8bed8797d90d25"
+    }
+  }
+}
