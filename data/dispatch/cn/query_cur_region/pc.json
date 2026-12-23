@@ -6,22 +6,22 @@
     "data_url": "https://autopatchcn.hygxbgd.com/",
     "data_version_config": {
       "branch": "live_1.0",
-      "md5": "3db5913de04932a93e6a7cd0036513ab",
-      "silence_suffix": "02eeb3c972",
-      "silence_version": 1829668,
+      "md5": "d7de21cba85f6e788719e0d3f383c26c",
+      "silence_suffix": "904e8b4ec1",
+      "silence_version": 1882322,
       "size": 2855,
-      "suffix": "8add42c489",
-      "version": 1858312
+      "suffix": "3d5fcabc90",
+      "version": 1885934
     },
     "feedback_url": "{\"1\":\"https://webstatic.mihoyo.com/csc-service-center-fe/index.html?sign_type=2&auth_appid=csc&authkey_ver=1&win_direction=portrait&login_type=account&page_id=46&goToHall=true\",\"14\":\"https://webstatic.mihoyo.com/csc-custom-channel-fe/index.html?page_id=46&channel_user=EXTERNAL_PLAYER&need_login=true&visitor_mod=false&login_type=account&lang=zh-cn&special_region=true&sign_type=2&auth_appid=csc&authkey_ver=1&win_direction=portrait#/questionList\"}",
     "gateserver_port": 5341,
     "privacy_policy_url": "https://user.mihoyo.com/sdk/agreement.html#/priv_proto?app_id=13&biz=hyg_cn",
     "res_version_config": {
       "branch": "live_1.0",
-      "md5": "8dfb538187560d1310d225fea0331126",
-      "size": 176548,
-      "suffix": "a7718a1e2f",
-      "version": 1839616
+      "md5": "a274495b8ada31d2a1c2e0893b324976",
+      "size": 176549,
+      "suffix": "904e8b4ec1",
+      "version": 1882322
     },
     "resource_url": "https://autopatchcn.hygxbgd.com/"
   },

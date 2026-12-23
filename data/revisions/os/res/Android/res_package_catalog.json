@@ -134,7 +134,7 @@
       "fileCount": 125,
       "packageId": 1,
       "packageType": 1,
-      "totalSize": 1062899305
+      "totalSize": 1062899302
     },
     {
       "alwaysInstalled": false,
@@ -166,6 +166,7 @@
         "AssetBundle/blocks/00/02844178.blk",
         "AssetBundle/blocks/00/02976337.blk",
         "AssetBundle/blocks/00/03195552.blk",
+        "AssetBundle/blocks/00/03209961.blk",
         "AssetBundle/blocks/00/03318039.blk",
         "AssetBundle/blocks/00/03325961.blk",
         "AssetBundle/blocks/00/03496958.blk",
@@ -262,7 +263,6 @@
         "AssetBundle/blocks/00/13957605.blk",
         "AssetBundle/blocks/00/13972477.blk",
         "AssetBundle/blocks/00/14095771.blk",
-        "AssetBundle/blocks/00/14126508.blk",
         "AssetBundle/blocks/00/14167269.blk",
         "AssetBundle/blocks/00/14337642.blk",
         "AssetBundle/blocks/00/14509307.blk",
@@ -381,6 +381,7 @@
         "AssetBundle/blocks/00/03711659.blk",
         "AssetBundle/blocks/00/03712019.blk",
         "AssetBundle/blocks/00/03720567.blk",
+        "AssetBundle/blocks/00/03762095.blk",
         "AssetBundle/blocks/00/03789031.blk",
         "AssetBundle/blocks/00/03796900.blk",
         "AssetBundle/blocks/00/03820553.blk",
@@ -626,7 +627,6 @@
         "AssetBundle/blocks/00/12822952.blk",
         "AssetBundle/blocks/00/12831288.blk",
         "AssetBundle/blocks/00/12958961.blk",
-        "AssetBundle/blocks/00/13076590.blk",
         "AssetBundle/blocks/00/13106775.blk",
         "AssetBundle/blocks/00/13218062.blk",
         "AssetBundle/blocks/00/13273017.blk",
@@ -728,7 +728,7 @@
       "fileCount": 147,
       "packageId": 2,
       "packageType": 3,
-      "totalSize": 638902777
+      "totalSize": 639205337
     },
     {
       "alwaysInstalled": false,
@@ -834,6 +834,7 @@
         "AssetBundle/blocks/00/03033111.blk",
         "AssetBundle/blocks/00/03143684.blk",
         "AssetBundle/blocks/00/03195552.blk",
+        "AssetBundle/blocks/00/03209961.blk",
         "AssetBundle/blocks/00/03256255.blk",
         "AssetBundle/blocks/00/03318039.blk",
         "AssetBundle/blocks/00/03325961.blk",
@@ -852,6 +853,7 @@
         "AssetBundle/blocks/00/03711659.blk",
         "AssetBundle/blocks/00/03712019.blk",
         "AssetBundle/blocks/00/03720567.blk",
+        "AssetBundle/blocks/00/03762095.blk",
         "AssetBundle/blocks/00/03789031.blk",
         "AssetBundle/blocks/00/03796900.blk",
         "AssetBundle/blocks/00/03820553.blk",
@@ -1143,7 +1145,6 @@
         "AssetBundle/blocks/00/12831288.blk",
         "AssetBundle/blocks/00/12958961.blk",
         "AssetBundle/blocks/00/13076082.blk",
-        "AssetBundle/blocks/00/13076590.blk",
         "AssetBundle/blocks/00/13106775.blk",
         "AssetBundle/blocks/00/13167177.blk",
         "AssetBundle/blocks/00/13218062.blk",
@@ -1181,7 +1182,6 @@
         "AssetBundle/blocks/00/14072650.blk",
         "AssetBundle/blocks/00/14095771.blk",
         "AssetBundle/blocks/00/14121855.blk",
-        "AssetBundle/blocks/00/14126508.blk",
         "AssetBundle/blocks/00/14167269.blk",
         "AssetBundle/blocks/00/14254117.blk",
         "AssetBundle/blocks/00/14274604.blk",
@@ -1377,6 +1377,7 @@
         "AssetBundle/blocks/00/03033111.blk",
         "AssetBundle/blocks/00/03143684.blk",
         "AssetBundle/blocks/00/03195552.blk",
+        "AssetBundle/blocks/00/03209961.blk",
         "AssetBundle/blocks/00/03256255.blk",
         "AssetBundle/blocks/00/03318039.blk",
         "AssetBundle/blocks/00/03325961.blk",
@@ -1395,6 +1396,7 @@
         "AssetBundle/blocks/00/03711659.blk",
         "AssetBundle/blocks/00/03712019.blk",
         "AssetBundle/blocks/00/03720567.blk",
+        "AssetBundle/blocks/00/03762095.blk",
         "AssetBundle/blocks/00/03789031.blk",
         "AssetBundle/blocks/00/03796900.blk",
         "AssetBundle/blocks/00/03820553.blk",
@@ -1684,7 +1686,6 @@
         "AssetBundle/blocks/00/12831288.blk",
         "AssetBundle/blocks/00/12958961.blk",
         "AssetBundle/blocks/00/13076082.blk",
-        "AssetBundle/blocks/00/13076590.blk",
         "AssetBundle/blocks/00/13106775.blk",
         "AssetBundle/blocks/00/13167177.blk",
         "AssetBundle/blocks/00/13218062.blk",
@@ -1723,7 +1724,6 @@
         "AssetBundle/blocks/00/14072650.blk",
         "AssetBundle/blocks/00/14095771.blk",
         "AssetBundle/blocks/00/14121855.blk",
-        "AssetBundle/blocks/00/14126508.blk",
         "AssetBundle/blocks/00/14167269.blk",
         "AssetBundle/blocks/00/14254117.blk",
         "AssetBundle/blocks/00/14274604.blk",
@@ -1928,6 +1928,7 @@
         "AssetBundle/blocks/00/03711659.blk",
         "AssetBundle/blocks/00/03712019.blk",
         "AssetBundle/blocks/00/03720567.blk",
+        "AssetBundle/blocks/00/03762095.blk",
         "AssetBundle/blocks/00/03789031.blk",
         "AssetBundle/blocks/00/03796900.blk",
         "AssetBundle/blocks/00/03820553.blk",
@@ -2216,7 +2217,6 @@
         "AssetBundle/blocks/00/12822952.blk",
         "AssetBundle/blocks/00/12831288.blk",
         "AssetBundle/blocks/00/12958961.blk",
-        "AssetBundle/blocks/00/13076590.blk",
         "AssetBundle/blocks/00/13106775.blk",
         "AssetBundle/blocks/00/13113769.blk",
         "AssetBundle/blocks/00/13218062.blk",
@@ -2368,6 +2368,7 @@
         "AssetBundle/blocks/00/02695267.blk",
         "AssetBundle/blocks/00/02844178.blk",
         "AssetBundle/blocks/00/03195552.blk",
+        "AssetBundle/blocks/00/03209961.blk",
         "AssetBundle/blocks/00/03318039.blk",
         "AssetBundle/blocks/00/03325961.blk",
         "AssetBundle/blocks/00/03496958.blk",
@@ -2434,7 +2435,6 @@
         "AssetBundle/blocks/00/13957605.blk",
         "AssetBundle/blocks/00/13972477.blk",
         "AssetBundle/blocks/00/14095771.blk",
-        "AssetBundle/blocks/00/14126508.blk",
         "AssetBundle/blocks/00/14167269.blk",
         "AssetBundle/blocks/00/14337642.blk",
         "AssetBundle/blocks/00/14509307.blk",
@@ -2457,9 +2457,9 @@
       "fileCount": 527,
       "packageId": 99999,
       "packageType": 5,
-      "totalSize": 3262194905
+      "totalSize": 3262453021
     }
   ],
   "platform": "android",
-  "resRevision": 1839616
+  "resRevision": 1882322
 }

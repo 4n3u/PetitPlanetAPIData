@@ -1,11 +1,11 @@
 {
   "branch": "live_1.0",
-  "catalog_file_md5": "755b0e190a12cf9c352e60c1b23f1987",
+  "catalog_file_md5": "30244bbeb3993d4924ce17b43a7d9729",
   "catalog_file_size": 114468,
   "package_cl": null,
   "platform": "iOS",
-  "revision": 1839616,
+  "revision": 1882322,
   "suffix": null,
-  "version_file_md5": "871677ac0419963b9ef6bcddc4242dbb",
-  "version_file_size": 72537
+  "version_file_md5": "749e11a53063173a9fcb2730cbd21343",
+  "version_file_size": 72538
 }

@@ -1,11 +1,11 @@
 {
   "branch": "live_1.0",
-  "catalog_file_md5": "88fed2b77b8583b4152d27c4b472f55f",
+  "catalog_file_md5": "1a387fd376f55924c5543f288c9fa637",
   "catalog_file_size": 114474,
   "package_cl": null,
   "platform": "Android",
-  "revision": 1839616,
+  "revision": 1882322,
   "suffix": null,
-  "version_file_md5": "5764f6a84f58eeb6ad54e2d8a32207f2",
-  "version_file_size": 73814
+  "version_file_md5": "8e7bd47afed890b2b8209bc3de49f4fe",
+  "version_file_size": 73815
 }
