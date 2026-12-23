@@ -733,12 +733,43 @@ def update_readme_status(readme_path: Path, summary: dict[str, dict]) -> bool:
     return write_bytes_if_changed(readme_path, new_content.encode("utf-8"))
 
 
+def _compact_region_notes(notes: list[str]) -> tuple[str, ...]:
+    has_version_change = any(
+        n.startswith(("data ", "res ", "silence ", "build ", "predownload ", "client "))
+        for n in notes
+    )
+    has_build = any(n.startswith(("build ", "predownload ")) for n in notes)
+    has_dispatch = any(n.startswith("dispatch:") for n in notes)
+
+    compact: list[str] = []
+    for n in notes:
+        if n.startswith("dispatch:"):
+            continue
+        if has_build and n.startswith("branches("):
+            continue
+        if has_version_change and n.startswith("sophon:"):
+            continue
+        if n not in compact:
+            compact.append(n)
+
+    if has_dispatch and not has_version_change and "dispatch" not in compact:
+        compact.append("dispatch")
+    return tuple(compact)
+
+
 def format_commit_message(region_notes: dict[str, list[str]]) -> str:
-    parts = [f"{r}: {', '.join(notes)}" for r, notes in region_notes.items() if notes]
-    if not parts:
+    grouped: dict[tuple[str, ...], list[str]] = {}
+    for region, notes in region_notes.items():
+        if not notes:
+            continue
+        compact = _compact_region_notes(notes)
+        if not compact:
+            continue
+        grouped.setdefault(compact, []).append(region)
+
+    if not grouped:
         return "API update"
-    msg = " | ".join(parts)
-    return msg if len(msg) <= 120 else msg[:117] + "..."
+    return " | ".join(f"{'/'.join(regions)}: {', '.join(items)}" for items, regions in grouped.items())
 
 
 def main() -> int:
